@@ -1,0 +1,6 @@
+kit/
+kit.tar.gz
+NOTES.md
+__pycache__/
+transcripts.tar.gz
+grade*.txt
